@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "undertown",
+  "version": "${version}",
+  "name": "Undertown",
+  "description": "Every village hides a forgotten second town beneath it: tunnels, shops, secrets, quirky residents. Help them to upgrade the village above.",
+  "authors": ["Undertown contributors"],
+  "license": "MIT",
+  "contact": { "homepage": "https://github.com/YOUR_USER/undertown", "sources": "https://github.com/YOUR_USER/undertown", "issues": "https://github.com/YOUR_USER/undertown/issues" },
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.undertown.UndertownMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
